@@ -1,6 +1,6 @@
-# maps_technical_task
+# govuk_playwright
 
-TypeScript workspace for the maps technical task.
+TypeScript workspace for gov.uk holiday entitlement sample workflow
 
 ## Setup
 
